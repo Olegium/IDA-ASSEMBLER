@@ -1,4 +1,5 @@
 # IDA-ASSEMBLER
+<img width="411" height="316" alt="{4E527689-3026-4675-BA3E-D9A102B58DDC}" src="https://github.com/user-attachments/assets/0f9715b6-2d8a-44ac-ad34-d833275cda28" />
 
 <img width="485" height="282" alt="{CB95BE42-1A59-43E8-8A20-0B7915BAA0E5}" src="https://github.com/user-attachments/assets/d0cb582d-f59f-4390-84d1-e0e1bc771645" />
 <img width="297" height="411" alt="{3DF79ED3-2322-4669-AAB1-3F93423D1114}" src="https://github.com/user-attachments/assets/ea7cec51-b740-46cc-afc7-8abc3d7c1eaa" />
